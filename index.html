@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Book Lover Journal Kit — Visual Prompt Canvas Studio</title>
+<style>
+:root{--ink:#2c211b;--muted:#77695f;--paper:#fffaf2;--card:#fffdf8;--line:#eadccc;--sage:#9cae8a;--rose:#c88f8c;--cocoa:#755746;--cream:#f3dfbd;--plum:#6f5064;--gold:#c49a52;--shadow:0 18px 45px rgba(63,43,31,.12);--r:24px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 0%,#fff2da,transparent 32%),linear-gradient(135deg,#fffaf2 0%,#f7ede1 52%,#efe0d4 100%);line-height:1.55}.wrap{max-width:1180px;margin:0 auto;padding:26px}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch;background:rgba(255,253,248,.86);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);backdrop-filter:blur(10px)}.hero .panel{padding:34px}.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#fff8ed;color:var(--cocoa);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.09em}h1{font-family:Georgia,serif;font-size:clamp(36px,6vw,76px);line-height:.92;margin:18px 0 12px}.lead{font-size:18px;color:var(--muted);max-width:760px}.heroGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}.mini{padding:16px;border-radius:18px;background:#fff8ee;border:1px solid var(--line)}.mini b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--cocoa)}.visual{display:flex;flex-direction:column;justify-content:space-between;min-height:420px;position:relative;overflow:hidden}.visual:before{content:"";position:absolute;inset:24px;border-radius:28px;background:linear-gradient(140deg,#6f5064,#755746 46%,#9cae8a);opacity:.14}.shelf{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:auto 0}.book{height:clamp(120px,18vw,210px);border-radius:12px 12px 6px 6px;box-shadow:inset 0 -22px 35px rgba(50,30,18,.14);border:1px solid rgba(74,44,28,.18)}.book:nth-child(1){background:var(--sage);transform:translateY(18px)}.book:nth-child(2){background:var(--rose);height:180px}.book:nth-child(3){background:var(--cream);height:220px}.book:nth-child(4){background:var(--plum);height:165px}.book:nth-child(5){background:var(--gold);transform:translateY(28px)}.note{position:relative;margin-top:20px;padding:18px;border-radius:18px;background:#fffaf2;border:1px dashed var(--cocoa);font-family:Georgia,serif}.nav{position:sticky;top:0;z-index:5;margin:18px 0;padding:12px;border-radius:22px;background:rgba(255,250,242,.92);border:1px solid var(--line);box-shadow:0 12px 30px rgba(55,35,20,.08);backdrop-filter:blur(12px)}.navInner{display:flex;gap:8px;overflow:auto;padding-bottom:2px}.nav a,.chip,button.tab,button.viewBtn,.pageBtn{white-space:nowrap;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 13px;font-size:13px;font-weight:750;cursor:pointer}.nav a:hover,.chip:hover,button:hover{border-color:var(--cocoa)}section{scroll-margin-top:92px;margin:24px 0}.sectionTitle{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:12px}h2{font-family:Georgia,serif;font-size:clamp(26px,3vw,40px);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.four{grid-template-columns:repeat(4,1fr)}.card{padding:20px}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted)}.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chip{display:inline-flex;background:#fff8ed}.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.swatch{min-height:100px;border-radius:18px;border:1px solid var(--line);padding:12px;display:flex;align-items:flex-end;color:#2b211c;font-weight:850}.promptTools{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}.tabs{display:flex;gap:8px;overflow:auto;padding:2px}.tab.active,.viewBtn.active,.pageBtn.active{background:var(--ink);color:#fff;border-color:var(--ink)}.promptGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}.promptCard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px;box-shadow:0 10px 26px rgba(55,35,20,.06)}.promptCard .meta{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:8px}.num{font-weight:900;color:var(--cocoa)}.cat{font-size:12px;padding:5px 9px;border-radius:999px;background:#f5eadb;color:var(--cocoa);font-weight:800}.promptText{margin:0;color:#3c2f28}.compact .promptText{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.pager{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:14px}details{padding:0;overflow:hidden}summary{cursor:pointer;padding:18px 20px;font-weight:900;list-style:none}summary::-webkit-details-marker{display:none}.detailBody{padding:0 20px 20px;color:var(--muted)}.formatGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.format{border:1px solid var(--line);background:#fff;border-radius:18px;padding:16px}.format b{display:block;color:var(--ink);margin-bottom:4px}.quote{font-family:Georgia,serif;font-size:20px;color:var(--cocoa);background:#fff8ed;border-left:5px solid var(--gold);padding:18px;border-radius:16px}.footer{padding:30px;text-align:center;font-family:Georgia,serif;font-size:26px}.small{font-size:13px;color:var(--muted)}ul.clean{padding-left:18px;margin:8px 0 0;color:var(--muted)}li{margin:5px 0}@media(max-width:860px){.hero,.grid,.grid.two,.grid.four,.promptGrid,.formatGrid{grid-template-columns:1fr}.wrap{padding:16px}.hero .panel{padding:24px}.visual{min-height:330px}.swatches{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero" id="top">
+    <div class="panel">
+      <span class="eyebrow">Research-first prompt collection</span>
+      <h1>Book Lover Journal Kit</h1>
+      <p class="lead">A finished commercial planning canvas for a cozy, literary, print-ready digital product collection with 75 image prompts, adaptable product formats, cohesive visual identity, SEO support, and shop-ready listing language.</p>
+      <div class="heroGrid">
+        <div class="mini"><b>Theme</b> Cozy Literary Archive</div>
+        <div class="mini"><b>Quantity</b> 75 prompt variations</div>
+        <div class="mini"><b>Style</b> Warm vintage-modern, soft editorial, printable-safe</div>
+        <div class="mini"><b>Goal</b> Build a cohesive bookish journal kit for multiple marketplaces</div>
+      </div>
+    </div>
+    <aside class="visual panel" aria-label="Decorative book stack visual">
+      <div class="shelf"><div class="book"></div><div class="book"></div><div class="book"></div><div class="book"></div><div class="book"></div></div>
+      <div class="note">“For readers who collect stories, margins, moods, and tiny paper rituals.”</div>
+    </aside>
+  </header>
+
+  <nav class="nav" aria-label="Canvas sections"><div class="navInner">
+    <a href="#research">Research</a><a href="#theme">Theme</a><a href="#uses">Uses</a><a href="#buyer">Buyer</a><a href="#direction">Direction</a><a href="#identity">Identity</a><a href="#formula">Formula</a><a href="#prompts">Prompts</a><a href="#expansion">Expansion</a><a href="#formats">Formats</a><a href="#negative">Negative</a><a href="#testing">Testing</a><a href="#seo">SEO</a><a href="#listing">Listing</a><a href="#quality">Quality</a>
+  </div></nav>
+
+  <section id="research">
+    <div class="sectionTitle"><h2>Research and Market Reading</h2><span class="small">Completed for this theme</span></div>
+    <div class="grid three">
+      <div class="card"><h3>Demand Signals</h3><p>Bookish digital products are visible across reading trackers, digital stickers, printable planners, journal inserts, bookmarks, bookshelf logs, scrapbooking assets, and digital illustration categories.</p></div>
+      <div class="card"><h3>Saturated Angles</h3><p>Generic book stacks, plain “reading log” sheets, simple star-rating stickers, and repeated beige-only cozy designs are common, so this collection adds richer props, micro scenes, and format-specific composition.</p></div>
+      <div class="card"><h3>Opportunity Gap</h3><p>The strongest angle is a complete visual system: cozy reader scenes, tracker-friendly icons, margin notes, bookish props, printable pages, and merch-ready art that all feel from the same collection.</p></div>
+    </div>
+  </section>
+
+  <section id="theme" class="grid two">
+    <div class="card"><h2>Professional Theme Label</h2><p class="quote">Cozy Literary Archive Journal Kit</p><p>A warm, tactile book-lover collection built around reading rituals, annotated pages, tiny library details, and soft vintage-modern styling.</p></div>
+    <div class="card"><h2>Collection Concept</h2><p>Create a modular kit that feels like a curated reader’s desk: printable logs, sticker icons, quote-card scenes, review pages, shelf trackers, bookmark art, pattern tiles, clipart clusters, and social graphics that share the same cozy visual language.</p></div>
+  </section>
+
+  <section id="uses">
+    <div class="sectionTitle"><h2>Best Commercial Use Cases</h2></div>
+    <div class="grid four">
+      <div class="card"><h3>Reading Journal Inserts</h3><p>Review pages, monthly reading logs, bookshelf trackers, genre mood boards, book wishlists, reading challenge dashboards.</p></div>
+      <div class="card"><h3>Stickers and Clipart</h3><p>Book stacks, tea cups, book carts, annotation tabs, rating stars, mini readers, library cards, cozy nook icons.</p></div>
+      <div class="card"><h3>Wall Art and Posters</h3><p>Nursery reading corners, home library prints, book club decor, reading nook quote posters, seasonal bookish art.</p></div>
+      <div class="card"><h3>POD and Social Graphics</h3><p>Tote bags, mugs, shirts, bookmarks, shop banners, launch graphics, book club posts, printable bundle covers.</p></div>
+    </div>
+  </section>
+
+  <section id="buyer" class="grid two">
+    <div class="card"><h2>Target Buyer Profile</h2><p>Primary buyers are avid readers, book club hosts, bullet journal fans, cozy hobby collectors, library lovers, teachers, home-library decorators, journalers, and gift shoppers who want a practical but beautiful way to track reading.</p><div class="tagrow"><span class="chip">Avid readers</span><span class="chip">Book clubs</span><span class="chip">Planner lovers</span><span class="chip">Teachers</span><span class="chip">Cozy decor buyers</span></div></div>
+    <div class="card"><h2>Why This Direction Works</h2><p>The kit turns a broad niche into a system. Buyers can use it for tracking, decorating, gifting, planning, printing, and personalizing, while sellers can split the same visual family into smaller listings or bundle it as a premium coordinated collection.</p></div>
+  </section>
+
+  <section id="direction" class="grid two">
+    <div class="card"><h2>Differentiated Creative Direction</h2><p>Use “tiny library rituals” as the signature: stamped due-date cards, page tabs, ribbon bookmarks, brass lamps, tea rings, marginalia, genre labels, book carts, pressed florals, library ladders, and handwritten review snippets. Avoid relying only on piles of books.</p></div>
+    <div class="card"><h2>Color Palette Strategy</h2><p>Keep the palette warm and printable: cream paper base, sage accents, cocoa outlines, dusty rose warmth, plum depth, and antique gold highlights. Use white or transparent backgrounds for stickers and clipart, textured cream for journal pages, and deeper plum or cocoa for wall art contrast.</p></div>
+  </section>
+
+  <section id="identity">
+    <div class="sectionTitle"><h2>Visual Identity System</h2></div>
+    <div class="swatches" aria-label="Color palette">
+      <div class="swatch" style="background:#fff6e7">Paper Cream<br>#FFF6E7</div><div class="swatch" style="background:#9cae8a">Library Sage<br>#9CAE8A</div><div class="swatch" style="background:#755746;color:white">Cocoa Ink<br>#755746</div><div class="swatch" style="background:#c88f8c">Dusty Rose<br>#C88F8C</div><div class="swatch" style="background:#6f5064;color:white">Quiet Plum<br>#6F5064</div><div class="swatch" style="background:#c49a52">Antique Gold<br>#C49A52</div>
+    </div>
+    <div class="grid three" style="margin-top:14px">
+      <div class="card"><h3>Shape Language</h3><p>Rounded labels, torn-paper corners, arched shelves, soft book spines, oval lamp glows, scalloped sticker edges, neat white margins.</p></div>
+      <div class="card"><h3>Texture Direction</h3><p>Soft watercolor grain, light paper fiber, subtle pencil shading, gentle ink outline, faint stamp marks, not overly distressed.</p></div>
+      <div class="card"><h3>Recurring Detail Bank</h3><p>Due-date stamps, star ratings, tiny genre tabs, book darts, tea rings, pressed leaves, ribbon markers, quote cards, glasses, pencils, library ladders, cats, candles, page flags.</p></div>
+    </div>
+  </section>
+
+  <section id="formula">
+    <div class="sectionTitle"><h2>Prompt Architecture Formula</h2></div>
+    <div class="card"><p><b>Use this creative structure:</b> subject + action + signature prop + micro detail + emotion + environment + composition + color direction + visual style + commercial use format. Keep each prompt specific, printable, brand-safe, and adaptable across backgrounds.</p></div>
+  </section>
+
+  <section id="prompts">
+    <div class="sectionTitle"><h2>Prompt Variations</h2><span id="count" class="small"></span></div>
+    <div class="promptTools card">
+      <div class="tabs" id="tabs" aria-label="Prompt category filters"></div>
+      <div class="tabs"><button class="viewBtn active" data-view="compact">Compact view</button><button class="viewBtn" data-view="expanded">Expanded view</button></div>
+    </div>
+    <div id="promptGrid" class="promptGrid compact" aria-live="polite"></div>
+    <div id="pager" class="pager" aria-label="Prompt pages"></div>
+  </section>
+
+  <section id="expansion">
+    <div class="sectionTitle"><h2>Style Expansion Pack</h2></div>
+    <div class="grid three">
+      <details open><summary>Soft Watercolor Library</summary><div class="detailBody">Use translucent washes, cocoa ink outlines, gentle paper grain, and quiet cream backgrounds for stickers, posters, and clipart.</div></details>
+      <details><summary>Minimal Line Art Reader</summary><div class="detailBody">Use clean monoline strokes, generous negative space, isolated props, and simple sage or plum accents for coloring pages and KDP interiors.</div></details>
+      <details><summary>Vintage Scrapbook Collage</summary><div class="detailBody">Use layered library cards, torn labels, pressed botanicals, page stamps, and muted parchment textures for junk journals and printable packs.</div></details>
+      <details><summary>Modern Book Club Editorial</summary><div class="detailBody">Use flat-lay layouts, refined typography space, high contrast props, and elegant lighting for social graphics and listing images.</div></details>
+      <details><summary>Cottage Reading Nook</summary><div class="detailBody">Use window seats, quilts, tea cups, climbing vines, and sunlit shelves for wall art, nursery prints, and cozy poster sets.</div></details>
+      <details><summary>Playful Sticker Sheet</summary><div class="detailBody">Use rounded forms, expressive tiny faces, white kiss-cut borders, and consistent scale for physical or digital sticker collections.</div></details>
+    </div>
+  </section>
+
+  <section id="formats">
+    <div class="sectionTitle"><h2>Product Format Adaptations</h2></div>
+    <div class="formatGrid">
+      <div class="format"><b>Stickers</b>Use isolated subjects, transparent or white backgrounds, bold edges, 0.125 inch safe margin, and simple silhouettes that read at small sizes.</div>
+      <div class="format"><b>Clipart</b>Render individual PNG-friendly motifs with no hard shadows, clear object boundaries, and cohesive color accents across every file.</div>
+      <div class="format"><b>Coloring Pages</b>Ask for black-and-white line art, closed shapes, balanced detail density, large open spaces, and no heavy grayscale texture.</div>
+      <div class="format"><b>Wall Art</b>Use vertical 4:5 or 2:3 compositions, refined margins, quote-safe blank zones, deeper contrast, and room-decor color harmony.</div>
+      <div class="format"><b>Printable Posters</b>Keep text areas optional, backgrounds softly textured, and central art within a safe border for home printing and trimming.</div>
+      <div class="format"><b>Junk Journal Pages</b>Layer aged paper, library cards, labels, botanical scraps, and bookish ephemera while leaving writable areas unobstructed.</div>
+      <div class="format"><b>Bookmarks</b>Use tall narrow crops, top and bottom focal balance, tiny repeated motifs, and room for tassel holes or rounded corners.</div>
+      <div class="format"><b>Seamless Patterns</b>Repeat book carts, page tabs, tea cups, stars, pencils, candles, and shelf labels with varied scale and generous breathing room.</div>
+      <div class="format"><b>POD Graphics</b>Use strong silhouettes, limited colors, centered designs, no tiny illegible text, and contrast that survives fabric or mug printing.</div>
+      <div class="format"><b>KDP Interiors</b>Use low-ink layouts, readable tracker sections, consistent margins, repeatable pages, and separate cover art from interior worksheets.</div>
+      <div class="format"><b>Social Graphics</b>Use square or vertical crops, clear focal points, blank text zones, and seasonal launch-ready scenes for promotions.</div>
+      <div class="format"><b>Nursery Art</b>Use gentle readers, animals with books, warm shelves, low contrast, soothing expressions, and calm bedtime reading details.</div>
+    </div>
+  </section>
+
+  <section id="negative" class="grid two">
+    <div class="card"><h2>Reusable Negative Prompt</h2><p>blurry, low resolution, warped book shapes, unreadable tiny lettering, misspelled words, celebrity likeness, famous character, copyrighted logo, brand mark, harsh neon palette, cluttered composition, cropped subject, extra limbs, distorted hands, unsafe content, photorealistic face artifacts, heavy shadows, muddy colors, watermark, mockup frame, messy background, duplicate objects, AI text errors</p></div>
+    <div class="card"><h2>Printability Notes</h2><p>Keep important details inside safe margins, avoid tiny decorative text, separate transparent clipart from textured printable pages, test at thumbnail size, and create light and dark background variants for shop previews.</p></div>
+  </section>
+
+  <section id="testing">
+    <div class="sectionTitle"><h2>Prompt Testing Checklist</h2></div>
+    <div class="grid three">
+      <div class="card"><h3>Visual Specificity</h3><ul class="clean"><li>Subject and action are obvious.</li><li>Signature prop is visible.</li><li>Micro detail adds charm without clutter.</li></ul></div>
+      <div class="card"><h3>Commercial Fit</h3><ul class="clean"><li>Works in at least one saleable format.</li><li>Background is controlled.</li><li>Print margins and scale are usable.</li></ul></div>
+      <div class="card"><h3>Brand Safety</h3><ul class="clean"><li>No protected titles or logos.</li><li>No living artist names.</li><li>No misleading income or ranking claims.</li></ul></div>
+    </div>
+  </section>
+
+  <section id="improve">
+    <div class="sectionTitle"><h2>Improvement Commands</h2></div>
+    <div class="grid two">
+      <div class="card"><h3>For Stickers and Clipart</h3><p>Make the subject more isolated, simplify the background, add a clean white border, increase silhouette clarity, preserve the warm sage and cocoa palette, and keep all details readable at small size.</p></div>
+      <div class="card"><h3>For Journal Pages</h3><p>Convert the scene into a printable reading journal page with low-ink line art, wide writing spaces, soft header decoration, consistent margins, and subtle bookish icons that do not interfere with handwriting.</p></div>
+      <div class="card"><h3>For Wall Art</h3><p>Refine the composition into a vertical poster with a calm focal point, premium paper texture, deeper plum and cocoa contrast, balanced negative space, and a cozy reading-nook mood suitable for home decor.</p></div>
+      <div class="card"><h3>For Patterns</h3><p>Turn the motifs into a seamless repeat with varied scale, no crowded corners, consistent line weight, soft cream background, and alternating book, tea, tab, candle, and star details.</p></div>
+    </div>
+  </section>
+
+  <section id="seo">
+    <div class="sectionTitle"><h2>SEO Keyword Bank</h2></div>
+    <div class="card"><div class="tagrow" id="keywords"></div></div>
+  </section>
+
+  <section id="listing" class="grid two">
+    <div class="card"><h2>Listing Title Ideas</h2><ul class="clean" id="titles"></ul></div>
+    <div class="card"><h2>Product Description</h2><p>Bring cozy reading rituals into your journal, planner, or creative shop with this Book Lover Journal Kit concept. The collection is designed around warm library textures, reading nooks, book stacks, review cards, tea cups, page tabs, bookmarks, and soft vintage-modern details. Use the artwork direction for printable reading logs, book review pages, digital stickers, clipart, bookmarks, wall art, junk journal pages, seamless patterns, KDP interiors, and book club graphics. The palette combines cream paper, sage, cocoa, dusty rose, quiet plum, and antique gold for a cohesive look that feels calm, giftable, and easy to bundle.</p></div>
+  </section>
+
+  <section id="quality">
+    <div class="sectionTitle"><h2>Quality Check Summary</h2></div>
+    <div class="grid four">
+      <div class="card"><h3>Alignment</h3><p>Built directly for a book lover journal kit with reader-focused assets and product formats.</p></div>
+      <div class="card"><h3>Originality</h3><p>Uses unique tiny library rituals rather than only generic book stacks.</p></div>
+      <div class="card"><h3>Flexibility</h3><p>Supports stickers, clipart, printables, KDP interiors, POD, wall art, patterns, and social graphics.</p></div>
+      <div class="card"><h3>Safety</h3><p>Avoids protected characters, celebrity likenesses, brand logos, living artist names, and unsupported guarantees.</p></div>
+    </div>
+  </section>
+
+  <div class="footer panel">Ready for the next theme.</div>
+</div>
+
+<script>
+const prompts=[
+['Stickers & Clipart','A curled-up bookworm mascot balances a tiny teacup bookmark, wearing round glasses with one gold star reflection, feeling quietly delighted in a cushioned reading nook, centered with a clean kiss-cut border, colored in cream, sage, cocoa, and dusty rose, rendered as soft watercolor clipart for a book journal sticker.'],
+['Stickers & Clipart','A cheerful reader hugs three stacked novels beside a ribbon bookmark, showing tiny genre tabs along the page edges, feeling proud in a miniature home library, framed as a rounded isolated icon with generous white space, colored in paper cream, cocoa, sage, and antique gold, rendered as cozy hand-drawn clipart for a planner sticker.'],
+['Stickers & Clipart','A sleepy tabby cat naps on an open book next to a brass reading lamp, with a small pressed leaf tucked into the chapter, feeling peaceful on a wooden desk, composed as a compact oval sticker with a clean outline, colored in warm cream, walnut, sage, and dusty rose, rendered in gentle watercolor style for a reading journal sticker sheet.'],
+['Stickers & Clipart','A tiny rolling book cart glides beside a steaming mug, carrying labeled shelves with miniature star ratings, feeling playful in a cozy study corner, arranged in a front-facing icon composition with balanced margins, colored in sage, cocoa, cream, and antique gold, rendered as polished digital clipart for bookish planner stickers.'],
+['Stickers & Clipart','A smiling stack of annotated books leans against a fountain pen, with page flags in three different colors, feeling organized on a cream paper surface, centered as a die-cut sticker with soft shadowless edges, colored in cocoa ink, sage, dusty rose, and plum, rendered as whimsical watercolor clipart for a reading tracker sticker.'],
+['Stickers & Clipart','A round library due-date stamp presses onto a tiny review card beside a book dart, showing a faint ink halo detail, feeling nostalgic on a vintage checkout desk, composed as a circular badge with a crisp border, colored in parchment cream, cocoa, muted red, and antique gold, rendered as scrapbook-style clipart for a journal sticker.'],
+['Stickers & Clipart','A cozy candle flickers beside a paperback and wool blanket, with a tiny bookmark tassel crossing the lower corner, feeling calm in a rainy window nook, arranged as a small square sticker scene with soft rounded corners, colored in cream, sage, cocoa, and quiet plum, rendered as soft gouache-style clipart for printable planner stickers.'],
+['Stickers & Clipart','A pair of reading glasses rests over a half-filled bookshelf tracker, with tiny star stickers scattered near the frame, feeling satisfied on a tidy journaling desk, composed as a flat-lay icon with clear negative space, colored in cocoa, cream, sage, and dusty rose, rendered as clean watercolor clipart for a book review sticker.'],
+['Stickers & Clipart','A miniature reader sits inside a teacup holding a tiny novel, with a page flag shaped like a leaf, feeling enchanted in a small library alcove, centered as a playful sticker with a smooth white border, colored in cream, sage, rosy beige, and antique gold, rendered as cute storybook clipart for book lover stickers.'],
+['Stickers & Clipart','A book stack tied with cotton ribbon supports a tiny vase of pressed flowers, showing handwritten spine labels without readable text, feeling tender on a sunlit shelf, composed as a vertical isolated sticker, colored in ivory, sage, dusty rose, cocoa, and plum, rendered in delicate watercolor for journal decoration clipart.'],
+['Stickers & Clipart','A cozy fox librarian carries a review clipboard beside a miniature book cart, with three tiny check marks on the page, feeling helpful in a warm woodland library, framed as a centered character sticker with clean margins, colored in cocoa, rust, sage, and cream, rendered as soft illustrated clipart for children-friendly reading journal stickers.'],
+['Stickers & Clipart','A moonlit pile of bedtime books sits under a glowing star bookmark, with tiny page tabs peeking like constellations, feeling dreamy in a quiet bedroom reading corner, composed as a crescent-shaped sticker icon, colored in quiet plum, cream, antique gold, and cocoa, rendered as gentle watercolor clipart for a nightly reading tracker sticker.'],
+['Journal Pages','A neatly arranged reading log page displays a stack of books beside a brass pencil, with tiny dotted rating stars along the margin, feeling orderly on a cream paper desk, composed in a vertical printable layout with wide writing space, colored in sage, cocoa, dusty rose, and ivory, rendered as clean stationery illustration for a book journal insert.'],
+['Journal Pages','A monthly reading dashboard opens beside a steaming cup and ribbon marker, with miniature genre labels tucked into the header, feeling encouraging in a cozy planner spread, composed with clear boxes and soft decorative corners, colored in cream, sage, cocoa, and antique gold, rendered as printable watercolor stationery for a reading planner page.'],
+['Journal Pages','A book review worksheet sits under reading glasses and a tiny page flag, with a small mood tracker row in the footer, feeling reflective on a calm library table, composed as a low-ink vertical page with safe margins, colored in cocoa line art with sage and rose accents, rendered as soft minimal stationery for a printable review journal.'],
+['Journal Pages','A bookshelf tracker fills a tall page beside a small potted plant bookmark, with each blank spine outlined for coloring, feeling motivating in a sunlit study, composed as a centered printable page with generous border space, colored in cream, cocoa, and muted sage, rendered as clean line-and-wash stationery for a reading challenge insert.'],
+['Journal Pages','A to-be-read list page shows a tiny ladder leaning against book spines, with small checkbox tabs shaped like bookmarks, feeling hopeful in a cozy home library, arranged as a vertical worksheet with clear title space, colored in ivory, cocoa, sage, and dusty rose, rendered as warm printable planner art for a TBR journal page.'],
+['Journal Pages','A favorite quotes page features an open book and fountain pen, with faint tea-ring texture near the corner, feeling thoughtful on an antique writing desk, composed with four large note boxes and decorative margins, colored in parchment cream, cocoa, plum, and antique gold, rendered as vintage stationery illustration for a printable book journal insert.'],
+['Journal Pages','A book club notes page displays teacups around a central discussion card, with tiny numbered tabs along the side, feeling welcoming in a shared reading table scene, composed as a clean letter-size printable with structured sections, colored in sage, cream, cocoa, and rose, rendered as soft editorial stationery for a book club planner page.'],
+['Journal Pages','A seasonal reading bucket list page shows falling leaves around a stack of novels, with tiny acorn page markers as checkboxes, feeling cozy in an autumn window nook, arranged as a printable vertical layout with blank list lines, colored in cocoa, sage, terracotta, cream, and gold, rendered as gentle watercolor stationery for a seasonal reading journal.'],
+['Journal Pages','A reading habit tracker page features a crescent of tiny books around a calendar grid, with miniature star icons marking completion, feeling steady in a quiet evening desk scene, composed with balanced monthly boxes and wide margins, colored in cream, plum, cocoa, and muted sage, rendered as clean printable planner art for a journal tracker.'],
+['Journal Pages','A genre discovery page shows labeled book tabs fanning from an open notebook, with a tiny compass charm on the ribbon, feeling curious in a warm library corner, composed as a vertical worksheet with six category panels, colored in sage, cream, cocoa, dusty rose, and antique gold, rendered as refined watercolor stationery for a reading planner insert.'],
+['Journal Pages','A library loan tracker page presents a stamped card pocket beside a pencil and small clock, with tiny due-date boxes in the corner, feeling practical on a vintage checkout counter, composed as a low-ink printable form with neat rows, colored in parchment, cocoa, sage, and muted red, rendered as retro stationery art for a book journal page.'],
+['Journal Pages','A reading reflections page shows a cozy armchair silhouette beside an open journal, with tiny page-corner florals and dotted lines, feeling introspective in a lamp-lit reading nook, composed as an airy printable page with large writing blocks, colored in cream, cocoa, sage, and plum, rendered as soft hand-drawn stationery for a reflection journal insert.'],
+['Bookmarks','A tall bookmark design shows a reader curled under a quilt with a paperback, with a tiny brass lamp glowing near the top, feeling serene in a narrow window nook, composed in a vertical crop with balanced top and bottom motifs, colored in cream, sage, cocoa, and dusty rose, rendered as soft watercolor art for a printable bookmark.'],
+['Bookmarks','A slim bookmark features stacked novels climbing like a ladder beside pressed botanicals, with tiny page numbers hidden on the spines, feeling nostalgic on a parchment background, composed as a centered vertical strip with safe trim margins, colored in cocoa, cream, sage, plum, and antique gold, rendered as vintage botanical illustration for a book lover bookmark.'],
+['Bookmarks','A moon and star reading bookmark shows an open book releasing tiny glowing page flags, with a delicate tassel hole area left blank, feeling dreamy over a quiet bedroom shelf, composed as a tall symmetrical layout, colored in deep plum, cream, antique gold, and cocoa, rendered as soft storybook watercolor for a printable bookmark.'],
+['Bookmarks','A tea-and-books bookmark displays a steaming cup balanced on three paperbacks, with a small cinnamon stick detail near the saucer, feeling comforting on a cream paper field, composed as a vertical flat-lay with rounded corners, colored in sage, cocoa, dusty rose, and ivory, rendered as cozy gouache-style art for a reader gift bookmark.'],
+['Bookmarks','A library card bookmark shows a tiny checkout pocket filled with flower-shaped page tabs, with faint stamp texture around the border, feeling lovingly collected in a vintage archive setting, composed as a tall card layout with editable blank lines, colored in parchment, cocoa, muted rose, sage, and gold, rendered as retro printable ephemera for a journal bookmark.'],
+['Bookmarks','A cat reading companion bookmark shows a tabby tail curling around a paperback, with one tiny bookmark charm shaped like a star, feeling sleepy beside a warm shelf lamp, composed as a vertical illustration with clean side margins, colored in cream, cocoa, sage, and honey gold, rendered as gentle watercolor clipart for a cozy bookmark.'],
+['Bookmarks','A garden reader bookmark shows a book resting on a stone bench, with tiny pressed violets marking the chapter, feeling refreshed in a quiet courtyard library, composed as a tall scenic crop with soft foreground detail, colored in sage, cream, cocoa, dusty lilac, and rose, rendered as delicate watercolor art for a printable literary bookmark.'],
+['Bookmarks','A book club bookmark displays three tiny mugs around a stacked novel centerpiece, with miniature discussion stars along the edge, feeling social and warm on a tabletop, composed as a vertical strip with repeatable icon rhythm, colored in cream, cocoa, sage, dusty rose, and plum, rendered as polished digital illustration for a book club favor bookmark.'],
+['Bookmarks','A minimalist bookmark shows a single fountain pen drawing a ribbon line through an open book, with a tiny ink dot heart at the bottom, feeling elegant in a quiet study, composed with generous negative space and safe trim border, colored in ivory, cocoa, muted sage, and antique gold, rendered as refined line art for a printable reader bookmark.'],
+['Wall Art','A peaceful reader sits in a window seat surrounded by arched shelves, holding a ribbon-marked novel with tiny pressed flowers in the pages, feeling absorbed in afternoon light, composed as a vertical poster with generous border space, colored in cream, sage, cocoa, rose, and antique gold, rendered as warm watercolor wall art for a reading nook print.'],
+['Wall Art','A home library corner glows under a brass lamp with a book cart and knitted blanket, showing tiny genre tabs along a nearby stack, feeling safe and inviting in a cozy room, composed as a balanced 4:5 interior scene, colored in cocoa, sage, quiet plum, cream, and gold, rendered as soft editorial illustration for printable wall art.'],
+['Wall Art','A whimsical bookshelf forms the shape of an open heart, with tiny bookmarks, stars, and tea cups hidden between the spines, feeling joyful against a cream background, composed as a centered poster graphic with clean negative space, colored in dusty rose, sage, cocoa, and antique gold, rendered as charming hand-painted art for book lover wall decor.'],
+['Wall Art','A little woodland animal reads beside a stack of bedtime stories, with a moon bookmark glowing over the page, feeling calm in a nursery reading corner, composed as a soft vertical print with rounded visual edges, colored in cream, sage, cocoa, muted gold, and gentle rose, rendered as sweet watercolor nursery wall art.'],
+['Wall Art','An antique desk holds an open reading journal, fountain pen, and library card, with tiny tea-ring circles and page tabs as micro details, feeling reflective in warm lamplight, composed as a refined flat-lay poster with spacious margins, colored in parchment, cocoa, plum, sage, and antique gold, rendered as vintage editorial art for printable bookish decor.'],
+['Wall Art','A rain-streaked window frames a cozy armchair and leaning book stack, with a single ribbon bookmark trailing onto the floor, feeling tranquil in a small apartment reading nook, composed as a moody vertical scene with soft focal lighting, colored in cream, cocoa, sage, dusty rose, and quiet plum, rendered as painterly watercolor wall art for home library decor.'],
+['Wall Art','A circular wreath of books, pencils, bookmarks, and pressed leaves surrounds a blank center, with tiny star ratings tucked between the leaves, feeling celebratory on a warm paper background, composed as a centered printable poster with optional quote space, colored in sage, cocoa, cream, rose, and gold, rendered as delicate watercolor illustration for book club wall art.'],
+['Wall Art','A tall library ladder rests beside color-coded book spines and a glowing candle, with a tiny cat paw peeking from the lower shelf, feeling magical in a quiet evening library, composed as a narrow vertical art print with layered depth, colored in plum, cocoa, sage, cream, and antique gold, rendered as cozy storybook illustration for printable wall decor.'],
+['Wall Art','A reader’s desk is arranged with a review card, stacked novels, tea cup, and botanical bookmark, with tiny handwritten-style marks kept abstract and unreadable, feeling productive in morning light, composed as a square poster flat-lay with premium negative space, colored in cream, sage, cocoa, dusty rose, and gold, rendered as refined watercolor art for shop display print.'],
+['Wall Art','A soft sunrise pours over a bookshelf and open journal, with tiny paper flags creating a rainbow of reading goals, feeling optimistic in a bright home study, composed as a vertical inspirational poster with a calm central shelf, colored in ivory, sage, honey gold, rose, and cocoa, rendered as airy gouache illustration for printable reading room art.'],
+['Patterns & POD','A seamless pattern of stacked books, tea cups, page tabs, and tiny stars repeats with small pressed leaf details, feeling cozy on a cream background, composed with balanced spacing and varied motif scale, colored in sage, cocoa, dusty rose, plum, and antique gold, rendered as soft watercolor surface design for wrapping paper or fabric.'],
+['Patterns & POD','A centered tote graphic shows a book cart overflowing with novels and bookmarks, with tiny star ratings on hanging tags, feeling cheerful against transparent space, composed as a bold front-facing design, colored in cocoa, sage, cream, rose, and gold, rendered as clean illustrative art for a POD tote bag.'],
+['Patterns & POD','A mug wrap scene displays a continuous shelf of books, candles, mugs, and reading glasses, with tiny page flags creating rhythm, feeling warm around a curved layout, composed as a horizontal repeat with safe edge space, colored in cream, cocoa, sage, dusty rose, and plum, rendered as cozy watercolor art for a book lover mug design.'],
+['Patterns & POD','A sweatshirt graphic features a rounded stack of novels under a tiny lamp, with a ribbon bookmark curling like a smile, feeling relaxed on a transparent background, composed as a centered chest print with strong silhouette, colored in cocoa, cream, sage, and antique gold, rendered as simple vintage-inspired illustration for POD apparel.'],
+['Patterns & POD','A seamless mini icon pattern mixes library cards, pencils, book darts, stars, and teacups, with tiny dotted texture between motifs, feeling playful on a soft ivory field, composed in a repeatable tile with clear spacing, colored in sage, cocoa, dusty rose, and honey gold, re
